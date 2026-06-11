@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'épicerie — Salute! · Quatorze spécialités d'Italie à Villejuif</title>
+  <meta name="description" content="Toute l'épicerie italienne de Salute! à Villejuif : charcuterie, focaccia, pizza al taglio, pâtes fraîches, café, huiles, sauces, spiritueux et plateaux apéritifs." />
+  <meta name="robots" content="noindex" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@300;400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>if (sessionStorage.getItem("saluteTransition")) document.documentElement.classList.add("is-entering");</script>
+</head>
+<body>
+  <a href="#main" class="skip">Aller au contenu</a>
+
+  <div class="cursor" data-cursor-dot></div>
+  <div class="cursor cursor--ring" data-cursor-ring><span class="drag-label">voir</span></div>
+
+  <!-- Overlay de transition -->
+  <div class="transition" data-transition aria-hidden="true">
+    <div class="transition__panel"></div><div class="transition__panel"></div>
+    <div class="transition__panel"></div><div class="transition__panel"></div>
+    <div class="transition__panel"></div>
+  </div>
+  <div class="transition__label" data-transition-label aria-hidden="true"><span>salute<span class="bang">!</span></span></div>
+
+  <header class="header">
+    <a href="index.html" class="brand" data-cursor data-transition-link>salute<span class="bang">!</span></a>
+    <nav class="header__nav" aria-label="Navigation principale">
+      <a href="index.html#selection" class="ulink" data-cursor data-transition-link>La sélection</a>
+      <a href="index.html#traiteur" class="ulink" data-cursor data-transition-link>Traiteur</a>
+      <a href="index.html#visite" class="header__cta ulink" data-cursor data-transition-link>Nous trouver</a>
+    </nav>
+    <button class="burger" data-burger aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Menu plein écran (mobile) -->
+  <div class="menu" id="menu" data-menu aria-hidden="true">
+    <div class="menu__bg"></div>
+    <nav class="menu__inner" aria-label="Menu">
+      <p class="eyebrow menu__eyebrow">Prodotti d'Italia · Villejuif</p>
+      <ul class="menu__list">
+        <li><a href="index.html" data-cursor data-transition-link><span class="menu__idx">01</span><span class="menu__txt">Accueil</span></a></li>
+        <li><a href="index.html#selection" data-cursor data-transition-link><span class="menu__idx">02</span><span class="menu__txt">La sélection</span></a></li>
+        <li><a href="index.html#traiteur" data-cursor data-transition-link><span class="menu__idx">03</span><span class="menu__txt">Traiteur</span></a></li>
+        <li><a href="index.html#visite" data-cursor data-transition-link><span class="menu__idx">04</span><span class="menu__txt">Nous trouver</span></a></li>
+      </ul>
+      <div class="menu__foot">
+        <div>
+          <h4>Visite</h4>
+          <a href="tel:+33146582104">+33 1 46 58 21 04</a>
+          <p>59 rue Jean-Jaurès, 94800 Villejuif</p>
+        </div>
+        <div class="menu__social">
+          <a href="https://www.instagram.com/salute.villejuif/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100075890296345" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section class="sub-hero">
+      <div class="wrap">
+        <a href="index.html" class="sub-hero__back" data-cursor data-transition-link>← Retour à l'accueil</a>
+        <p class="eyebrow" data-reveal>L'épicerie · 14 familles de produits</p>
+        <h1 class="sub-hero__title">
+          <span class="line"><span>Tout un voyage</span></span>
+          <span class="line"><span>en <em class="italic amber">Italia</em></span></span>
+        </h1>
+        <p class="sub-hero__lede" data-reveal>De la charcuterie de Gombitelli aux limoncellos de fin de repas — chaque rayon est une région, une famille, une saison. Filtrez pour explorer.</p>
+      </div>
+    </section>
+
+    <div class="filters">
+      <div class="wrap">
+        <div class="filters__row" data-filters>
+          <button class="is-active" data-filter="tous" data-cursor>Tout</button>
+          <button data-filter="charcuterie" data-cursor>Charcuterie</button>
+          <button data-filter="boulangerie" data-cursor>Boulangerie</button>
+          <button data-filter="epicerie" data-cursor>Épicerie fine</button>
+          <button data-filter="cafe" data-cursor>Café</button>
+          <button data-filter="cave" data-cursor>La cave</button>
+          <button data-filter="traiteur" data-cursor>Traiteur</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="shop">
+      <div class="wrap">
+        <div class="shop__grid" data-shop-grid>
+
+          <article class="p-card" data-cat="charcuterie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/charcuterie.jpg" alt="Plateau de charcuterie italienne — salamis toscans, mortadella, jambon" loading="lazy" /></div>
+            <span class="p-card__idx">01</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Charcuterie</span><h2 class="p-card__name">Salamis de Gombitelli</h2><p class="p-card__desc">Salamis toscans, mortadella, prosciutto et autres trésors de la charcuterie artisanale.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="boulangerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/focaccia.jpg" alt="Focaccia ligure croustillante cuite sur place" loading="lazy" /></div>
+            <span class="p-card__idx">02</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Boulangerie</span><h2 class="p-card__name">Focaccia ligure</h2><p class="p-card__desc">Croustillante et moelleuse, à l'huile d'olive et au gros sel — cuite sur place chaque jour.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="boulangerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/pizza-al-taglio.jpg" alt="Pizza al taglio à la romaine" loading="lazy" /></div>
+            <span class="p-card__idx">03</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Sur place</span><h2 class="p-card__name">Pizza al taglio</h2><p class="p-card__desc">À la coupe, à la romaine — pâte longuement maturée, garnitures de saison.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="boulangerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/pates-fraiches.jpg" alt="Pâtes fraîches — ravioli, tagliatelle, tortelli" loading="lazy" /></div>
+            <span class="p-card__idx">04</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Fait maison</span><h2 class="p-card__name">Pâtes fraîches</h2><p class="p-card__desc">Ravioli, tagliatelle, tortelli — préparées chaque semaine selon la tradition.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="epicerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/pates.jpg" alt="Pâtes sèches artisanales tréfilées au bronze" loading="lazy" /></div>
+            <span class="p-card__idx">05</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Les pâtes</span><h2 class="p-card__name">Pâtes sèches</h2><p class="p-card__desc">Tréfilage au bronze, séchage lent — issues des meilleurs pastifici régionaux.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="epicerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/sauces.jpg" alt="Bocaux de sauces tomate, pesto et ragù italiens" loading="lazy" /></div>
+            <span class="p-card__idx">06</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Les sauces</span><h2 class="p-card__name">Sauces &amp; pesto</h2><p class="p-card__desc">Sauces tomate, pesto alla genovese, ragù — prêtes à accompagner vos pâtes.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="epicerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/huiles-vinaigres.jpg" alt="Sélection d'huiles d'olive et vinaigres balsamiques italiens" loading="lazy" /></div>
+            <span class="p-card__idx">07</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Huiles &amp; vinaigres</span><h2 class="p-card__name">Huiles &amp; vinaigres</h2><p class="p-card__desc">Huiles d'olive extra-vierges de petits producteurs, balsamiques et vinaigres de vin.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="epicerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/legumes-conserves.jpg" alt="Légumes en conserve et tartinables italiens — antipasti, olives" loading="lazy" /></div>
+            <span class="p-card__idx">08</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Antipasti</span><h2 class="p-card__name">Conserves &amp; tartinables</h2><p class="p-card__desc">Légumes grillés à l'huile, tartinables d'aubergine ou d'artichaut, olives.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="epicerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/epicerie-sucree.jpg" alt="Colomba et panettoni artisanaux italiens" loading="lazy" /></div>
+            <span class="p-card__idx">09</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Sucré</span><h2 class="p-card__name">Épicerie sucrée</h2><p class="p-card__desc">Colomba, panettoni de saison, biscuits secs — la douceur de la pause café.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="epicerie" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/taralli.jpg" alt="Taralli et biscuits salés italiens pour l'apéritif" loading="lazy" /></div>
+            <span class="p-card__idx">10</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Salé</span><h2 class="p-card__name">Épicerie salée</h2><p class="p-card__desc">Taralli, grissini, friselle — les incontournables de l'apéritif italien.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="cafe" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/cafe.jpg" alt="Café italien en grains et moulu" loading="lazy" /></div>
+            <span class="p-card__idx">11</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Le café</span><h2 class="p-card__name">Espresso à la maison</h2><p class="p-card__desc">Mélanges italiens torréfiés artisanalement — le vrai goût de l'espresso.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="cave" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/spiritueux.jpg" alt="Sélection de grappa, marsala et limoncello italiens" loading="lazy" /></div>
+            <span class="p-card__idx">12</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">La cave</span><h2 class="p-card__name">Grappa, Marsala, Limoncello</h2><p class="p-card__desc">Grappas, marsalas, limoncellos et amari — apéritifs et digestifs d'Italie.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="traiteur" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/traiteur.jpg" alt="Préparations traiteur italiennes — lasagne, risotto, tiramisù" loading="lazy" /></div>
+            <span class="p-card__idx">13</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">Traiteur</span><h2 class="p-card__name">Préparations maison</h2><p class="p-card__desc">Lasagne, risotti, frittate, tiramisù — chaud et froid, à emporter ou livré.</p></div>
+          </article>
+
+          <article class="p-card" data-cat="traiteur" data-cursor="view">
+            <div class="p-card__media"><img src="assets/images/products/plateau-aperitif.jpg" alt="Plateau apéritif — charcuterie, fromages, antipasti, focaccia" loading="lazy" /></div>
+            <span class="p-card__idx">14</span><div class="p-card__grad"></div>
+            <div class="p-card__body"><span class="p-card__cat">À partager</span><h2 class="p-card__name">Plateaux apéritifs</h2><p class="p-card__desc">Charcuterie, fromages, antipasti, focaccia — sur commande pour vos événements.</p></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__mark" aria-hidden="true">salute<span class="bang">!</span></div>
+      <div class="footer__cols">
+        <div><h4>La maison</h4><p>Épicerie italienne &amp; traiteur. Les trésors de la Lunigiana, au cœur de Villejuif.</p></div>
+        <div><h4>Explorer</h4>
+          <a href="index.html#selection" class="ulink" data-cursor data-transition-link>La sélection</a>
+          <a href="index.html#traiteur" class="ulink" data-cursor data-transition-link>Traiteur</a>
+          <a href="epicerie.html" class="ulink" data-cursor>L'épicerie</a>
+        </div>
+        <div><h4>Visite</h4><p>59 rue Jean-Jaurès<br />94800 Villejuif</p><a href="tel:+33146582104" class="ulink" data-cursor>+33 1 46 58 21 04</a></div>
+        <div><h4>Suivre</h4>
+          <a href="https://www.instagram.com/salute.villejuif/" target="_blank" rel="noopener" class="ulink" data-cursor>Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=100075890296345" target="_blank" rel="noopener" class="ulink" data-cursor>Facebook</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© Salute! — Concept alternatif, proposition de refonte.</span>
+        <span>Direction cinématographique · GSAP + three.js</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="assets/js/epicerie.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "salute-redesign-notte",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Salute! — concept de refonte « Notte » (site statique, GitHub Pages)",
+  "scripts": {
+    "serve": "python3 -m http.server 4321",
+    "deploy": "npx -y gh-pages@6 -d . --dotfiles --nojekyll -m \"chore(deploy): publish static site\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
